@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#420303);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.page{
+    display:none;
+    width:200%;
+    max-width:600px;
+    height: auto;
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.active{
+    display:block;
+}
+
+h2{
+    color:#ff4d88;
+}
+
+img{
+    max-width:100%;
+    border-radius:15px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    margin:10px;
+    cursor:pointer;
+    background:#ff4d88;
+    color:white;
+    font-size:16px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.popup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+    text-align:center;
+     width:80%;
+    max-width:400px;
+    min-height:300px;
+}
+
+.languages{
+    text-align:left;
+    margin-top:15px;
+}
+
+.letter{
+    text-align:center;
+    line-height:1.8;
+    font-size:16px;
+    padding:10px 20px;
+}
+
+.flower{
+    width:180px;
+    border:3px solid #ff69b4;
+    border-radius:15px;
+    padding:10px;
+}
+
+.translations{
+    border:3px solid #ff69b4;
+    border-radius:15px;
+    padding:10px;
+    text-align:left;
+}
+
+.page5{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+    max-width:100px;
+    min-height:750px;
+    overflow-y:auto;
+}
+
+.letterPopup{
+    display:none;
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+    width:80%;
+    max-width:350px;
+    z-index:1000;
+    animation:pop .3s ease;
+}
+
+@keyframes pop{
+    from{
+        transform:translate(-50%,-50%) scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:translate(-50%,-50%) scale(1);
+        opacity:1;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+    <img src="dudu-cute.gif">
+    <h2>Hey Love! ❤️</h2>
+    <p>Can I ask you something?</p>
+
+    <button onclick="page2()">YES</button>
+    <button onclick="showPopup()">NO</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+    <img src="hug.gif" width="200">
+    <h2>Good girl, My Love❤️</h2>
+    <p>Are you ready?</p>
+
+    <button onclick="page3()">YES!!</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+    <img src="cuteeee.gif">
+    <h2>Will You Be Mine Until Lifetime? ❤️</h2>
+
+    <button onclick="page4()">YES</button>
+    <button onclick="showPopup()">NO</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+
+    <!-- Replace photo.jpg with your picture -->
+    <img src="flower.png" class="flower">
+
+    <div class="languages">
+        <p><b>English:</b> I Love You ❤️</p>
+        <p><b>Japanese:</b> 愛してる</p>
+        <p><b>Korean:</b> 사랑해</p>
+        <p><b>Spanish:</b> Te Amo</p>
+    </div>
+
+    <button onclick="showLetterPopup()">A Letter For You 💌</button>
+
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="page5">
+    <h2></h2>
+
+    <div class="letter" style="text-align: justify;">
+        My Love,<br><br>
+        Hello my love, my fave kaaway at palaging kakampi.
+        Alam mo ba bakit ginawa ko to? Kasi wala lang dejk HAHA.
+        This is just an appreciation for you, for always being there, 
+        kasi andaming nagbago simula nung dumating ka sakin masasabi ko na 
+        nung dumating Ka bumalik yung saya ng puso ko before ka kasi
+        dumating lost ako to the point na pati ako hindi ko na alam 
+        kung ano ang nakakapagpasaya sakin, nasakin naman lahat e lahat ng gusto ko 
+        pero may kulang talaga e pero nung dumating ka lahat nagbago, sobrang saya 
+        may times na nagaaway tayo pero walang wala yun compare sa 
+        kung paano mo ako napapasaya, wala na akong hihilingin pa sapat na kung
+        ano meron ako ngayon at dahil meron akong ikaw.
+
+        <br><br>Thank you for being part of my life love!
+        <br>I just want to remind you how much you mean to me. Every day, 
+        I find more reasons to be thankful for having you in my life.<br>I may not be perfect, but I promise
+        to always care for you, support you,and make you smile whenever I can.<br>I know I'm not perfect, and there are times when I make mistakes, 
+        but please know that my feelings for you are real.<br>Whenever you feel tired, sad, or unsure of
+         yourself, remember that there is someone who believes in you completely.
+         Thank you for being my safe place, my happiness, and my favorite person.
+          I hope you never forget how loved and appreciated you are.
+        <br><br>No matter what happens,
+        I will always choose you.
+
+        I love you so much. ❤️
+
+
+        <br><br>
+    Your Baby,
+    </div>
+</div>
+
+<!-- FUNNY POPUP -->
+<div class="popup" id="popup">
+    <img src="angry.gif" width="200">
+
+    <h3>How Dare You! 😤</h3>
+
+    <p>Go back and press YES!❤️</p>
+
+    <button onclick="hidePopup()">GO BACK</button>
+</div>
+
+<script>
+
+function hideAll(){
+    document.querySelectorAll('.page').forEach(page=>{
+        page.classList.remove('active');
+    });
+}
+
+function page2(){
+    hideAll();
+    document.getElementById('page2').classList.add('active');
+}
+
+function page3(){
+    hideAll();
+    document.getElementById('page3').classList.add('active');
+}
+
+function page4(){
+    hideAll();
+    document.getElementById('page4').classList.add('active');
+}
+
+function page5(){
+    hideAll();
+    document.getElementById('page5').classList.add('active');
+
+    // Play music when letter opens
+    const song = document.getElementById('loveSong');
+    song.play();
+}
+
+function showPopup(){
+    document.getElementById('popup').style.display='block';
+}
+
+function hidePopup(){
+    document.getElementById('popup').style.display='none';
+}
+
+function showLetterPopup(){
+    document.getElementById('letterPopup').style.display='block';
+}
+
+function openLetter(){
+
+    document.getElementById('letterPopup').style.display='none';
+
+    hideAll();
+    document.getElementById('page5').classList.add('active');
+
+    const song = document.getElementById('loveSong');
+    song.play();
+}
+
+</script>
+
+<audio id="loveSong" loop>
+    <source src="Dear.mp3" type="audio/mpeg">
+</audio>
+
+<div class="popup" id="letterPopup">
+    <img src="headphones.gif" width="180">
+
+    <h3>Heyy Bebiii ❤️</h3>
+
+    <p>
+        Please use your headphones 🎧<br>
+        or max your volume first. 🔊<br><br>
+        I prepared something for you. ❤️
+    </p>
+
+    <button onclick="openLetter()">Continue 💌</button>
+</div>
+
+</body>
+</html>
